@@ -4,9 +4,20 @@
   "version": "0.0.0",
   "type": "module",
   "scripts": {
-    "dev": "vite",
+    "setup": "npm ci && husky",
+    "dev": "vite --host --open",
     "build": "vue-tsc -b && vite build",
-    "preview": "vite preview"
+    "preview": "vite preview --host --open",
+    "test": "vitest",
+    "lint": "eslint --ext .js,.ts,.vue --fix src",
+    "format": "prettier . --write"
+  },
+  "lint-staged": {
+    "*.{ts,js,vue}": [
+      "npx eslint",
+      "npx prettier --write"
+    ],
+    "*.{css,html,json,md}": "npx prettier --write"
   },
   "dependencies": {
     "vue": "^3.5.24"
