@@ -1,7 +1,12 @@
 {
   "name": "memo-game",
   "private": true,
-  "version": "0.0.0",
+  "version": "0.0.1",
+  "author": {
+    "name": "Andrew Bubnov",
+    "email": "jackblack.nt@ya.ru",
+    "url": "https://t.me/frontandrew"
+  },
   "type": "module",
   "scripts": {
     "setup": "npm ci && husky",
